@@ -1,0 +1,15 @@
+h1 {
+  color: red;
+  font-size: larger;
+  font-family: cursive;
+  font-style: italic;
+  font-weight: 100;
+  line-height: 10px;
+  word-spacing: 20px;
+  letter-spacing: 2px;
+  text-align: center;
+  text-transform: capitalize;
+  text-decoration: overline;
+  text-decoration-color: cadetblue;
+  text-shadow: 10px 10px 10px red;
+}

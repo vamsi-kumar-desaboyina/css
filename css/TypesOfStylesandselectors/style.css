@@ -1,0 +1,29 @@
+/* universal selector */
+* {
+  padding: 0;
+  margin: 0;
+  font-size: larger;
+  font-family: cursive;
+}
+/* element selector/tag selector */
+h1 {
+  color: aqua;
+  background-color: rgb(93, 132, 167);
+}
+/* id selector */
+#head {
+  color: blueviolet;
+}
+/* class selector */
+.cls {
+  color: yellowgreen;
+}
+/* group selector */
+h1,
+p {
+  color: bisque;
+}
+/* child selector */
+div p {
+  color: burlywood;
+}
